@@ -191,14 +191,6 @@ The Event PDA uses `event`, organizer public key, and the little-endian event ID
 
 The source and Anchor configuration identify the program as `E92DmfyvMfLBWs9TqzFzN11khwxopKEvCKPoD3jY9zhw` for Devnet. The frontend defaults to the public Devnet RPC endpoint. For local integration testing, Anchor uses a local validator. A program ID in configuration is not, by itself, a guarantee that a deployment is currently available or maintained; check the target cluster before relying on it. Do not publish wallet keypairs or RPC credentials.
 
-## Limitations and next steps
-
-- The planned three-wallet Devnet end-to-end rehearsal has not been completed in the task tracker.
-- The demo seed script and research experiments for measured Solana costs/speed, Ethereum comparison, and scalping simulation remain planned and are not included.
-- Wallet-signature authentication for backend read/metadata requests is not implemented; those endpoints use the supplied public key as request data.
-- Mainnet, fiat payments, refunds, and secondary marketplace integrations are outside the current scope.
-- The frontend production build has previously emitted wallet dependency browser-externalization and bundle-size warnings, as recorded in the project journal.
-
 ## License and credits
 
 No license file or explicit license grant is present in the repository. No license is stated here; contact the project maintainers before reusing the code. The project uses Solana, Anchor, Metaplex Token Metadata, MongoDB, React, and the libraries listed above.
