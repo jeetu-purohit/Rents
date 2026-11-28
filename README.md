@@ -4,6 +4,12 @@
 
 The project explores a practical response to ticket scalping: each ticket keeps its original face value, resale price is capped against that value, and an organizer royalty is paid on resale. RENTS is a hackathon and portfolio project; it has not been presented as an audited or production-ready ticketing service.
 
+## License
+
+This project is licensed under the Apache License 2.0.
+
+See the [LICENSE](LICENSE) file for details.
+
 ## What it does
 
 - Organizers create events with capacity, face price, a resale cap, and a royalty rate.
